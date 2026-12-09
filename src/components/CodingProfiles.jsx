@@ -13,7 +13,7 @@ image: '/images/leetcode.png',
 {
 name: 'CodeChef',
 handle: 'soumyakanti16',
-rating: '1694',
+rating: '1760',
 label: 'Max rating · ⭐⭐⭐',
 solved: '300+',
 href: 'https://www.codechef.com/users/soumyakanti16',
