@@ -1921,3 +1921,51 @@ h1 span,
 }
 
 
+
+/* =========================================
+   21. TYPING ROLE ANIMATION
+========================================= */
+
+.hero-copy .hero-role {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  white-space: nowrap;
+}
+
+.hero-role .hero-role-text {
+  color: var(--blue-light);
+}
+
+.hero-role .typing-cursor {
+  display: inline-block;
+  color: #22bbee;
+  font-weight: 400;
+  margin-left: 3px;
+  animation: cursor-blink 0.8s steps(2, start) infinite;
+}
+
+@keyframes cursor-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+
+/* =========================================
+   22. RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .hero-copy .hero-role {
+    font-size: 16px;
+    min-height: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy h1 .hero-name-gradient,
+  .hero-role .typing-cursor {
+    animation: none;
+  }
+}
