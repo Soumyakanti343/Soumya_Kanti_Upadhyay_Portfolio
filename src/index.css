@@ -1952,4 +1952,20 @@ h1 span,
 }
 
 
+/* =========================================
+   22. RESPONSIVE
+========================================= */
 
+@media (max-width: 600px) {
+  .hero-copy .hero-role {
+    font-size: 16px;
+    min-height: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy h1 .hero-name-gradient,
+  .hero-role .typing-cursor {
+    animation: none;
+  }
+} 
